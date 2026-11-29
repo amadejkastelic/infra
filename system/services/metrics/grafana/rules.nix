@@ -137,11 +137,11 @@ in
           })
           (mkAlert {
             uid = "systemd-failed";
-            title = "Systemd Failed Units";
-            expr = ''node_systemd_units{state="failed"}'';
+            title = "Systemd Unit Failed";
+            expr = ''node_systemd_unit_state{state="failed"}'';
             threshold = 0;
             severity = "warning";
-            summary = "{{ $labels.instance }} has {{ $value }} failed systemd units";
+            summary = "Unit {{ $labels.name }} failed on {{ $labels.instance }}";
           })
           (mkAlert {
             uid = "smart-health-failed";
