@@ -242,6 +242,7 @@ in
         prowlarr.serviceConfig.LoadCredential = [
           "api_key:${config.services.prowlarr.apiConfig.apiKeyPath}"
         ];
+        prowlarr.serviceConfig.SystemCallFilter = lib.mkAfter [ "@chown" ];
 
         prowlarr.preStart = ''
           config_file="${config.services.prowlarr.dataDir}/config.xml"
