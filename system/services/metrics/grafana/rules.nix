@@ -17,7 +17,7 @@ let
       inherit uid title;
       condition = "B";
       for = duration;
-      keep_firing_for = keepFiringFor;
+      keepFiringFor = keepFiringFor;
       noDataState = "NoData";
       execErrState = "Alerting";
       annotations.summary = summary;
