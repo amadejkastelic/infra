@@ -72,5 +72,6 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
     homepage = "https://github.com/Ishidawg/LeShade";
     changelog = "https://github.com/Ishidawg/LeShade/releases/tag/${finalAttrs.version}";
     license = lib.licenses.mit;
+    platforms = lib.platforms.linux;
   };
 })

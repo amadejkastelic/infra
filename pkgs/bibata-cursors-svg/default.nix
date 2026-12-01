@@ -103,6 +103,8 @@ stdenvNoCC.mkDerivation (final: {
     runHook postInstall
   '';
 
+  meta.platforms = lib.platforms.linux;
+
   passthru.updateScript = nix-update-script {
     extraArgs = [
       "--flake"

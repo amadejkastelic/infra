@@ -12,7 +12,7 @@
       ...
     }:
     {
-      packages = {
+      packages = pkgs.lib.filterAttrs (_: pkgs.lib.meta.availableOn pkgs.stdenv.hostPlatform) {
         # instant repl with automatic flake loading
         repl = pkgs.callPackage ./repl { };
 
