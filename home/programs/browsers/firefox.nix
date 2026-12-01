@@ -1,5 +1,4 @@
 {
-  lib,
   pkgs,
   inputs,
   config,
@@ -49,7 +48,11 @@ in
   programs.firefox = {
     enable = true;
 
-    configPath = lib.mkIf pkgs.stdenv.hostPlatform.isLinux "${config.xdg.configHome}/mozilla/firefox";
+    configPath =
+      if pkgs.stdenv.hostPlatform.isDarwin then
+        ".mozilla/firefox"
+      else
+        "${config.xdg.configHome}/mozilla/firefox";
 
     policies = {
       AutofillAddressEnabled = true;
