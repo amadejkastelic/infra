@@ -9,12 +9,12 @@
       tilesize = 48;
       persistent-apps = [
         { app = "/System/Applications/Mail.app"; }
-        { app = "/Users/amadejk/Applications/Home Manager Apps/Visual Studio Code.app"; }
+        { app = "/Users/amadejk/Applications/Home Manager Apps/Zed.app"; }
         { app = "/Users/amadejk/Applications/Home Manager Apps/Ghostty.app"; }
         { app = "/System/Applications/Music.app"; }
         { app = "/System/Applications/Messages.app"; }
         { app = "/Users/amadejk/Applications/Home Manager Apps/Firefox.app"; }
-        { app = "/Users/amadejk/Applications/Home Manager Apps/Discord.app"; }
+        { app = "/Users/amadejk/Applications/Home Manager Apps/Vesktop.app"; }
       ];
     };
 
