@@ -6,13 +6,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "anthropic-skills";
-  version = "0-unstable-2026-11-16";
+  version = "0-unstable-2026-12-01";
 
   src = fetchFromGitHub {
     owner = "anthropics";
     repo = "skills";
-    rev = "e4bb5d960d87126ff3b3a8af1a104b7db67560ba";
-    hash = "sha256-Gr9LatjawHHK9uKpoclWoiDHZ0NTpP3/4Pmeatl8p/Q=";
+    rev = "6e83444ffacecd38b93d1be8381967de84a427f6";
+    hash = "sha256-px3KMfWa5pJ5FhlQPANn7wN17Fk5kKzk/SjuBwoU7iU=";
   };
 
   dontConfigure = true;
