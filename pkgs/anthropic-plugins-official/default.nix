@@ -11,8 +11,8 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "anthropics";
     repo = "claude-plugins-official";
-    rev = "c089d18a459b7dbe7f9bef0b72051eff412c5f80";
-    hash = "sha256-2hh/KoXobncje8WupaKbMgT/SkFkh6OEfbEeaN+Jjww=";
+    rev = "97d48671a0c2549d39b604f82d76fbd4e73e9d6a";
+    hash = "sha256-0mSq7Z0Dcr5/2G3mU1FoNLTB4Tx3tu8WWnNF4xvvS0E=";
   };
 
   dontConfigure = true;
