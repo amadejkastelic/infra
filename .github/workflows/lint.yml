@@ -37,7 +37,6 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@v32
         with:
-          install_url: https://nixos.org/nix/install
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
             experimental-features = nix-command flakes
@@ -78,7 +77,6 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@v32
         with:
-          install_url: https://nixos.org/nix/install
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
             experimental-features = nix-command flakes
@@ -158,7 +156,6 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@v32
         with:
-          install_url: https://nixos.org/nix/install
           extra_nix_config: |
             access-tokens = github.com=${{ secrets.GITHUB_TOKEN }}
             experimental-features = nix-command flakes
