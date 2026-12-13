@@ -43,8 +43,6 @@
           buildFirefoxXpiAddon = inputs.firefox-addons.lib.${system}.buildFirefoxXpiAddon;
         };
 
-        leshade = pkgs.callPackage ./leshade { };
-
         bbport = pkgs.callPackage ./bbport { };
 
         homeassistant-mojelektro-stats = pkgs.callPackage ./homeassistant-mojelektro-stats { };

@@ -17,6 +17,7 @@
       eden
       ryubing
       dolphin-emu
+      leshade
     ]
     ++ (
       let
