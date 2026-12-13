@@ -1,4 +1,8 @@
-{
+{ pkgs, ... }: {
+  home.packages = [
+    pkgs.herdr-desktop
+  ];
+
   programs.herdr = {
     enable = true;
 
