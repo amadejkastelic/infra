@@ -6,13 +6,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "claude-plugins-official";
-  version = "0-unstable-2026-12-11";
+  version = "0-unstable-2026-12-15";
 
   src = fetchFromGitHub {
     owner = "anthropics";
     repo = "claude-plugins-official";
-    rev = "c976f697a0dd0ea98e9836908c6954f490674239";
-    hash = "sha256-YpD1aY2qbQWz56v7EeuQDZNbUCZTEbecILQQN08uPJ0=";
+    rev = "2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5";
+    hash = "sha256-9yB97NWDmq3i59svr3TaY/gHg0O2jiHkxL2Zwht/c7k=";
   };
 
   dontConfigure = true;
