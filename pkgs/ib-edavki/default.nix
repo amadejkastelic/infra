@@ -7,14 +7,14 @@
 
 python3.pkgs.buildPythonPackage (finalAttrs: {
   pname = "ib_edavki";
-  version = "0-unstable-2026-03-29";
+  version = "0-unstable-2026-12-17";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "jamsix";
     repo = "ib-edavki";
-    rev = "22220f546378b638c129ffe4bd6f2c9a3139809c";
-    hash = "sha256-W0SBIC2UWnutCHgx3l1xh/ATa+KwDWJNR8tm9PDtYDk=";
+    rev = "26f52504945ac0610f3b0870d3e674089b0bf2cf";
+    hash = "sha256-QiwChwY1YkMmhLteh5/qkPkDBDOdg+E7l4E75plVarc=";
   };
 
   build-system = [ python3.pkgs.setuptools ];
