@@ -4,11 +4,11 @@
   fetchurl,
 }:
 let
-  version = "nightly-331-16b26745";
+  version = "nightly-333-b90713e0";
 
   src = fetchurl {
     url = "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/download/${version}/LongshotLauncher-${version}-x86_64.AppImage";
-    hash = "sha256-Vx5uWPGk+Io9nD3Sv8HMHKw3WsWHgFIcYOubYb6o8TE=";
+    hash = "sha256-Ybxs+SgMeVLbtjwqGhI/DXNsFnYl0Gb01rnS94og5aY=";
   };
 
   appdir = appimageTools.extract {
