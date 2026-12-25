@@ -31,6 +31,11 @@ let
       position = mkOption {
         type = types.str;
       };
+
+      bitdepth = mkOption {
+        type = types.ints.positive;
+        default = 8;
+      };
     };
   };
 

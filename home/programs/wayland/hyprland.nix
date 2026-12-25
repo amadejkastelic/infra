@@ -90,7 +90,12 @@ in
 
     settings = {
       monitor = map (display: {
-        inherit (display) output position scale;
+        inherit (display)
+          output
+          position
+          scale
+          bitdepth
+          ;
         mode = "${toString display.width}x${toString display.height}@${toString display.refreshRate}";
       }) displays;
 
@@ -155,6 +160,7 @@ in
           enable_hyprcursor = true;
           no_hardware_cursors = false;
         };
+        quirks.prefer_hdr = 2;
         ecosystem = {
           enforce_permissions = false;
           no_update_news = true;

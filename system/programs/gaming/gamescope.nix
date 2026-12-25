@@ -9,6 +9,7 @@ in
 {
   programs.gamescope = {
     enable = true;
+    enableWsi = true;
     package = pkgs.gamescope;
     args = [
       "--backend wayland"
@@ -16,6 +17,7 @@ in
       "-W ${toString gaming.width}"
       "-H ${toString gaming.height}"
       "-r ${toString gaming.refreshRate}"
+      "--hdr-enabled"
       "-f"
     ];
   };

@@ -8,6 +8,7 @@
         refreshRate = 180;
         position = "0x0";
         scale = 1;
+        bitdepth = 10;
       }
     ];
 
