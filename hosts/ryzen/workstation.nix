@@ -2,20 +2,20 @@
   workstation = {
     displays = [
       {
-        output = "DP-2";
-        width = 5120;
+        output = "DP-3";
+        width = 2560;
         height = 1440;
-        refreshRate = 120;
+        refreshRate = 180;
         position = "0x0";
-        scale = 1.25;
+        scale = 1;
       }
     ];
 
     gaming = {
-      output = "DP-2";
+      output = "DP-3";
       width = 2560;
       height = 1440;
-      refreshRate = 120;
+      refreshRate = 180;
       scale = 1;
     };
   };
