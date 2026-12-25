@@ -309,18 +309,14 @@ in
           inherit opacity;
         })
         (windowRule { class = "^(discord|vesktop)$"; } {
-          float = true;
           workspace = "8 silent";
           center = true;
-          size = "1920 1080";
           inherit opacity;
         })
         (windowRule { initial_class = "^(Cider)$"; } {
-          float = true;
           inherit opacity;
           workspace = "9 silent";
           center = true;
-          size = "1920 1080";
         })
         (windowRule { title = "^(Picture-in-Picture)$"; } {
           float = true;
@@ -345,6 +341,7 @@ in
           fullscreen = true;
           render_unfocused = true;
         })
+        # Battle.net
         (windowRule { initial_class = "^(steam_app_2964959715)$"; } {
           fullscreen = false;
           suppress_event = "maximize fullscreen activatefocus";
@@ -364,13 +361,6 @@ in
             decorate = false;
           }
         )
-        (windowRule { initial_title = "Hearthstone"; } {
-          float = true;
-          size = "1920 1080";
-          max_size = "1920 1080";
-          min_size = "1920 1080";
-          center = true;
-        })
         (windowRule { class = "^(mpv|.+exe|celluloid)$"; } { idle_inhibit = "focus"; })
         (windowRule {
           class = "^(firefox)$";
@@ -385,7 +375,6 @@ in
           dim_around = true;
           float = true;
           center = true;
-          size = "1920 1080";
         })
         (windowRule { class = "^(polkit-gnome-authentication-agent-1)$"; } { dim_around = true; })
         (windowRule { class = "Waydroid"; } { float = true; })
