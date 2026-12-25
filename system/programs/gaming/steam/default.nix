@@ -49,7 +49,7 @@ in
                 "-h 1440"
                 "-trusted"
                 "-novid"
-                "-freq 120"
+                "-freq ${toString config.workstation.gaming.refreshRate}"
                 "+fps_max 0"
                 "+exec autoexec"
               ];
