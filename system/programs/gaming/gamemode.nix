@@ -42,6 +42,7 @@ let
         gaps_out = 0,
         border_size = 1,
       },
+      ${lib.optionalString gaming.vrr "misc = { vrr = 1 },"}
     })"
     ${powerprofilesctl} set performance
     ${notify-send} -u low -a 'Gamemode' 'Optimizations activated'

@@ -10,6 +10,7 @@ let
 
   displays = config.workstation.displays;
   gaming = config.workstation.gaming;
+  gamingDisplay = lib.findFirst (candidate: candidate.output == gaming.output) null displays;
   cursorName = "Bibata-Modern-Ice-Hyprcursor";
   cursorSize = 24;
   opacity = "0.93";
@@ -159,6 +160,9 @@ in
           inactive_timeout = 0;
           enable_hyprcursor = true;
           no_hardware_cursors = false;
+        }
+        // lib.optionalAttrs (gamingDisplay.vrrMinRefreshRate != null) {
+          min_refresh_rate = gamingDisplay.vrrMinRefreshRate;
         };
         quirks.prefer_hdr = 2;
         ecosystem = {

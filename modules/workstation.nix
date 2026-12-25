@@ -36,11 +36,21 @@ let
         type = types.ints.positive;
         default = 8;
       };
+
+      vrrMinRefreshRate = mkOption {
+        type = types.nullOr types.ints.positive;
+        default = null;
+      };
     };
   };
 
   gamingType = types.submodule {
-    options = modeOptions;
+    options = modeOptions // {
+      vrr = mkOption {
+        type = types.bool;
+        default = false;
+      };
+    };
   };
 in
 {
