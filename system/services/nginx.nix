@@ -35,7 +35,7 @@ in
           locations."/" = {
             proxyPass = "https://$upstream";
             extraConfig = ''
-              resolver 1.1.1.1 8.8.8.8 valid=300s ipv6=off;
+              resolver 127.0.0.1 valid=300s ipv6=off;
               set $upstream amadejkastelic.github.io;
             '';
           };
