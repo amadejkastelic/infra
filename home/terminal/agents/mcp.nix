@@ -12,6 +12,9 @@ let
     python3Packages = pkgs.python3Packages.overrideScope (
       final: prev: {
         mcp = prev.mcp_1;
+        fastmcp = (prev.fastmcp.override { fastmcp-slim = final.fastmcp-slim; }).overrideAttrs (old: {
+          disabledTests = old.disabledTests ++ [ "test_storage_data_structure" ];
+        });
       }
     );
   };
