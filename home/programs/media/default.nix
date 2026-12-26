@@ -15,5 +15,6 @@
       kdePackages.gwenview
       audacious
       cider-2
+      sonora
     ];
 }
