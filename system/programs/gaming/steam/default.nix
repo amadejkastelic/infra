@@ -64,6 +64,13 @@ in
               };
               args = [ "/HID/UseISteamInput:False" ];
             };
+            "1888160" = {
+              name = "Armored Core VI";
+              env = {
+                PROTON_ENABLE_WAYLAND = 1;
+                PROTON_FORCE_HDR = 1;
+              };
+            };
           };
     };
 
