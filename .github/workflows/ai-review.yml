@@ -84,7 +84,7 @@ jobs:
              lib/, versioned packages missing passthru.updateScript.
           3. Security: reading or writing sops-encrypted secrets.yaml files (forbidden),
              hardcoded credentials, unnecessarily broad permissions or open firewall ports.
-          4. Conventions: the repo formats with nixfmt-rfc-style and keeps code
+          4. Conventions: the repo formats with nixfmt and keeps code
              self-documenting without comments.
 
           Respond with only a JSON object, no prose and no code fences, of this shape:

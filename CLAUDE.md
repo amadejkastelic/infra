@@ -92,7 +92,7 @@ nix build .#bbport
 ## Code Style and Conventions
 
 ### Nix Formatting
-- **Formatter:** `treefmt` (backed by `nixfmt-rfc-style`, configured in `treefmt.toml`)
+- **Formatter:** `treefmt` (backed by `nixfmt`, configured in `treefmt.toml`)
 - **Run automatically:** Pre-commit hooks ensure formatting
 - **CI:** `nix flake check` runs on every push/PR via `.github/workflows/lint.yml`
 
@@ -112,7 +112,7 @@ nix build .#bbport
 ├── flake.nix              # Main flake (flake-parts, NixOS + darwin systems)
 ├── Justfile               # just recipes (update, upgrade, gc)
 ├── .sops.yaml             # sops rules + public age keys (plain config, safe to read)
-├── treefmt.toml           # nixfmt-rfc-style config
+├── treefmt.toml           # nixfmt config
 ├── docs/                  # Topical docs (LUKS.md, SERVER.md)
 ├── .github/workflows/     # CI: nix (checks + host upgrades), update-flake, update-packages, mirrors
 ├── home/                  # Home Manager configurations

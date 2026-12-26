@@ -26,7 +26,7 @@ in
     extraPackages = [
       pkgs.nix
       pkgs.treefmt
-      pkgs.nixfmt-rfc-style
+      pkgs.nixfmt
     ];
 
     settings = {
