@@ -2,10 +2,11 @@
 {
   homelab.subdomains = [ "qbittorrent" ];
   services.qbittorrent = {
-    enable = true;
+    # using starlink, enable when fiber
+    enable = false;
 
     nginx = {
-      enable = true;
+      enable = false;
       hostName = "qbittorrent.${config.homelab.domain}";
     };
 
