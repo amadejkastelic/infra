@@ -6,4 +6,5 @@
   };
 
   flake.homeManagerModules.workstation = import ./workstation.nix;
+  flake.homeManagerModules.omp = import ./omp.nix;
 }
