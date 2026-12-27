@@ -19,7 +19,6 @@
     [
       gnumake
       hoppscotch
-      signal-desktop
     ]
     ++ lib.optionals (!pkgs.stdenv.hostPlatform.isDarwin) [
       kdePackages.ark
