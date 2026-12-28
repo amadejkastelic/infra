@@ -20,7 +20,7 @@ let
 
   extensions = {
     "extensions.autoCheckUpdates" = false;
-    "extensions.autoUpdate" = false;
+    "extensions.autoUpdate" = "off";
     "extensions.ignoreRecommendations" = true;
     "extensions.verifySignature" = false;
     "update.mode" = "none";
