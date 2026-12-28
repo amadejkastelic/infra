@@ -59,6 +59,11 @@
       outputStyle = "concise";
       tui = "default";
 
+      voice = {
+        enabled = true;
+        mode = "hold";
+      };
+
       env = {
         CLAUDE_CODE_AUTO_MODE_SERVER = "0";
         CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC = "1";
