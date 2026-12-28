@@ -12,6 +12,9 @@ in
   imports = [ inputs.sops-nix.nixosModules.sops ];
 
   sops = {
-    age.sshKeyPaths = map getKeyPath keys;
+    age = {
+      keyFile = "/var/lib/sops-nix/key.txt";
+      sshKeyPaths = map getKeyPath keys;
+    };
   };
 }
