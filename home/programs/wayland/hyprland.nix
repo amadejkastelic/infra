@@ -340,6 +340,7 @@ in
           immediate = true;
           fullscreen = true;
           suppress_event = "maximize fullscreen";
+          idle_inhibit = "focus";
           render_unfocused = true;
         })
         # Battle.net
