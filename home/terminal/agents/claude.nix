@@ -7,6 +7,8 @@
   ...
 }:
 {
+  home.packages = [ pkgs.sox ];
+
   programs.claude-code = {
     enable = true;
 
