@@ -71,6 +71,13 @@ in
                 PROTON_FORCE_HDR = 1;
               };
             };
+            "883710" = {
+              name = "Resident Evil 2";
+              env = {
+                PROTON_ENABLE_WAYLAND = 1;
+                PROTON_FORCE_HDR = 1;
+              };
+            };
           };
     };
 
