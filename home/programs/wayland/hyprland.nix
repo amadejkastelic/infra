@@ -339,6 +339,7 @@ in
           workspace = "name:Gaming";
           immediate = true;
           fullscreen = true;
+          suppress_event = "maximize";
           render_unfocused = true;
         })
         # Battle.net
