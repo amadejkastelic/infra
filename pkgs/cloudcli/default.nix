@@ -8,16 +8,16 @@
 }:
 buildNpmPackage rec {
   pname = "cloudcli";
-  version = "1.37.14";
+  version = "1.37.15";
 
   src = fetchFromGitHub {
     owner = "siteboon";
     repo = "claudecodeui";
     tag = "v${version}";
-    hash = "sha256-6hjhgX/j2PqaY5KDiJib4/NkGrNT060WD8gytbRceAE=";
+    hash = "sha256-9D0NyDW3ba6PERfU+umOi9SN7p08g84WL+RTercWzeA=";
   };
 
-  npmDepsHash = "sha256-EcCM50y8RLYKaGn0+4RwVhrHXqD/T9ya+VanWFDv7CY=";
+  npmDepsHash = "sha256-0rGbLf3AzkDrdHgPp2VSuw1eByqm/kR3Lz6gwE8+RLM=";
 
   npmFlags = [ "--ignore-scripts" ];
 
