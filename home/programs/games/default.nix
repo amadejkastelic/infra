@@ -8,6 +8,7 @@
   home.packages =
     with pkgs;
     [
+      epic-games-launcher
       winetricks
       adwsteamgtk
       steam-run
