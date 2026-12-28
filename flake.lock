@@ -897,11 +897,11 @@
         "pre-commit-hooks": "pre-commit-hooks"
       },
       "locked": {
-        "lastModified": 1798463904,
-        "narHash": "sha256-XxoyNiyoacA+UlnHii9x/KmyqEyQG5RQnjfzxdjftz0=",
+        "lastModified": 1798469981,
+        "narHash": "sha256-vilrIrem4gbH/P9bAoivblF0iGutvX7v9sRl5J3MdoQ=",
         "owner": "amadejkastelic",
         "repo": "grabby",
-        "rev": "eb4ecd7685194a4919eb218f36c6a8444a670af9",
+        "rev": "f4764d0d205d23f0f89f5d92d2c7174b4a38ebf5",
         "type": "github"
       },
       "original": {
