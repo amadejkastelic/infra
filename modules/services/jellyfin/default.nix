@@ -353,8 +353,6 @@ in
 
       jellyfin-plugins = lib.mkIf (cfg.plugins != [ ]) {
         description = "Install Jellyfin plugins";
-        after = [ "jellyfin-auth.service" ];
-        requires = [ "jellyfin-auth.service" ];
         before = [ "jellyfin.service" ];
         wantedBy = [ "multi-user.target" ];
 
