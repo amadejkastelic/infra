@@ -318,6 +318,7 @@ in
           workspace = "9 silent";
           center = true;
         })
+        (windowRule { initial_class = "^(sonora)$"; } { workspace = "9 silent"; })
         (windowRule { title = "^(Picture-in-Picture)$"; } {
           float = true;
           pin = true;
