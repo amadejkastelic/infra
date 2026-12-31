@@ -1,13 +1,10 @@
 {
   config,
-  inputs,
   lib,
   pkgs,
   ...
 }:
 let
-  zAiBaseUrl = "https://api.z.ai/api/mcp";
-  zAiAuthorization = "Bearer \${Z_AI_API_KEY}";
   mcp-nixos = pkgs.mcp-nixos.override {
     python3Packages = pkgs.python3Packages.overrideScope (
       final: prev: {
@@ -42,28 +39,6 @@ in
       };
       nixos = {
         command = lib.getExe mcp-nixos;
-      };
-      web-search-prime = {
-        type = "remote";
-        url = zAiBaseUrl + "/web_search_prime/mcp";
-        headers.Authorization = zAiAuthorization;
-      };
-      web-reader = {
-        type = "remote";
-        url = zAiBaseUrl + "/web_reader/mcp";
-        headers.Authorization = zAiAuthorization;
-      };
-      zread = {
-        type = "remote";
-        url = zAiBaseUrl + "/zread/mcp";
-        headers.Authorization = zAiAuthorization;
-      };
-      z-ai-vision = {
-        command = lib.getExe inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.z-ai-vision-mcp-server;
-        env = {
-          Z_AI_MODE = "ZAI";
-          Z_AI_API_KEY = "\${Z_AI_API_KEY}";
-        };
       };
       grafana = {
         command = "${pkgs.writeShellScript "mcp-grafana-wrapped" ''

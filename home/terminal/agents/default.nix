@@ -7,7 +7,6 @@
   ];
 
   sops.secrets = {
-    z-ai-api-token = { };
     kimi-api-token = { };
     grafana-service-account-token = { };
   };

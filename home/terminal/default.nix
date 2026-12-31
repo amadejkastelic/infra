@@ -33,6 +33,5 @@ in
   sops.secrets = {
     codeberg-token = { };
     github-token = { };
-    z-ai-api-token = { };
   };
 }

@@ -5,7 +5,6 @@
   requireConfig: "optional",
 
   // flake.lock is handled by update-flake.yml; pkgs/* by update-packages.yml.
-  // npm off avoids the vendored pkgs/z-ai-vision-mcp-server/package-lock.json.
   nix: { enabled: false },
   npm: { enabled: false },
 

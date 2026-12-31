@@ -81,7 +81,6 @@ nix build .#wl-ocr
 nix build .#bibata-cursors-svg
 nix build .#sekiro-fps-unlock
 nix build .#openrgb-rc
-nix build .#z-ai-vision-mcp-server
 nix build .#magewell-usb-capture
 nix build .#ib-edavki
 nix build .#jellyfin-plugin-intro-skipper
