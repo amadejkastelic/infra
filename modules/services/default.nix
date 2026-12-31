@@ -2,7 +2,6 @@
   imports = [
     ./arr
     ./blocky.nix
-    ./cloudcli.nix
     ./dashboard.nix
     ./firefox-syncserver.nix
     ./forgejo.nix

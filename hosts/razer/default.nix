@@ -14,7 +14,6 @@
     ./immich.nix
     ./jellyfin.nix
     ./nvidia.nix
-    ./cloudcli.nix
   ];
 
   sops.defaultSopsFile = ./secrets.yaml;

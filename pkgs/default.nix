@@ -30,8 +30,6 @@
         jellyfin-plugin-file-transformation = pkgs.callPackage ./jellyfin-plugin-file-transformation { };
         jellyfin-plugin-kodisyncqueue = pkgs.callPackage ./jellyfin-plugin-kodisyncqueue { };
 
-        cloudcli = pkgs.callPackage ./cloudcli { };
-
         nordvpn-proxy = pkgs.callPackage ./nordvpn-proxy {
           buildFirefoxXpiAddon = inputs.firefox-addons.lib.${system}.buildFirefoxXpiAddon;
         };

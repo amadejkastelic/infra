@@ -149,7 +149,6 @@ in
                   title = "Developer";
                   sites = [
                     (site "Forgejo" "git" "di:forgejo" null)
-                    (site "CloudCLI" "vibe" "di:claude-ai" null)
                   ];
                 }
                 {
