@@ -6,8 +6,5 @@
     ./omp.nix
   ];
 
-  sops.secrets = {
-    kimi-api-token = { };
-    grafana-service-account-token = { };
-  };
+  sops.secrets.grafana-service-account-token = { };
 }
