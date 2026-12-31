@@ -67,6 +67,7 @@
       env = {
         CLAUDE_CODE_AUTO_MODE_SERVER = "0";
         CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC = "1";
+        CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS = "1";
         API_TIMEOUT_MS = "3000000";
       };
     };
