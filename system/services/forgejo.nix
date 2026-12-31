@@ -49,12 +49,6 @@ in
 
     secrets.mailer.PASSWD = config.sops.secrets.gmail-password.path;
 
-    dump = {
-      enable = true;
-      backupDir = "${config.nas.backupDir}/forgejo/";
-      type = "tar.zst";
-    };
-
     provision = {
       enable = true;
       adminUsername = "amadejkastelic";
