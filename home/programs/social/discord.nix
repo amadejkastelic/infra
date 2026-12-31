@@ -4,7 +4,13 @@
 
   programs.nixcord = {
     enable = true;
-    discord.enable = false;
+    discord = {
+      enable = false;
+      phoenix = {
+        enable = true;
+        clientMod = "sunbird";
+      };
+    };
     vesktop.enable = true;
 
     config = {
@@ -26,6 +32,15 @@
         webScreenShareFixes.enable = true;
         silentTyping.enable = true;
         messageLogger.enable = true;
+
+        sunbird = {
+          desktop-themes = {
+            enable = true;
+            theme = "Catppuccin Mocha";
+          };
+          message-logger.enable = true;
+          silent-typing.enable = true;
+        };
       };
     };
   };

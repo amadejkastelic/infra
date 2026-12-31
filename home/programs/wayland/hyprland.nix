@@ -308,7 +308,7 @@ in
           float = true;
           inherit opacity;
         })
-        (windowRule { class = "^(discord|vesktop)$"; } {
+        (windowRule { class = "^(discord|vesktop|com.discord.libdiscord)$"; } {
           workspace = "8 silent";
           center = true;
           inherit opacity;
