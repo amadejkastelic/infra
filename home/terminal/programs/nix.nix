@@ -18,7 +18,6 @@
     enable = true;
     nix-direnv.enable = true;
     enableZshIntegration = config.programs.zsh.enable;
-    enableNushellIntegration = config.programs.nushell.enable;
     silent = true;
   };
 }

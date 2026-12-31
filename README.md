@@ -11,7 +11,7 @@ Personal NixOS and Home Manager configuration using flake-parts for a modular, r
 - **Hyprland Desktop**: Modern Wayland compositor with comprehensive theming
 - **Catppuccin Theme**: Consistent theming across all applications
 - **Gaming Setup**: Steam, GameMode, Gamescope, and various gaming tools
-- **Development Envgironment**: Pre-configured editors (Neovim, VSCode), terminal tools (Nushell, Ghostty), and AI agents
+- **Development Envgironment**: Pre-configured editors (Neovim, VSCode), terminal tools (Zsh, Ghostty), and AI agents
 - **AI Integration**: Claude Code with MCPs
 - **Secret Management**: Encrypted secrets using sops-nix
 - **Pre-commit Hooks**: Automated code formatting and linting
@@ -127,7 +127,7 @@ nix-shell -p sops --run "sops updatekeys path/to/secrets.yaml"
 - **VSCode**: IDE with extensions (also VSCode server support)
 - **Git**: Version control with custom configuration
 - **Ghostty**: Terminal emulator
-- **Nushell**: Modern shell with structured data
+- **Zsh**: Interactive shell
 - **AI Agents**: Claude, and MCP integration
 
 ### Media & Gaming

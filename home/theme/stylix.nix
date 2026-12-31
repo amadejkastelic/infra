@@ -25,7 +25,6 @@
       hyprlock.enable = false;
       firefox.profileNames = [ "default" ];
       hyprpaper.enable = lib.mkForce false;
-      nushell.enable = false;
       starship.enable = false;
       zed.enable = false;
     };
