@@ -113,11 +113,6 @@ let
     "zig.zls.path" = "zls";
   };
 
-  continue = {
-    "continue.telemetryEnabled" = false;
-    "continue.enableTabAutocomplete" = true;
-  };
-
   svelte = {
     "svelte.enable-ts-plugin" = true;
   };
@@ -155,7 +150,6 @@ in
     // nix
     // python
     // zig
-    // continue
     // svelte
     // copilot
     // claude-code;
