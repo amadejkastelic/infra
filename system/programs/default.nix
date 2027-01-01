@@ -26,5 +26,8 @@
     dconf.enable = true;
 
     seahorse.enable = false;
+
+    # Airpods
+    librepods.enable = true;
   };
 }
