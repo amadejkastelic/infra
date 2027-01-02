@@ -30,6 +30,8 @@ in
       serviceConfig = {
         Type = "oneshot";
         RuntimeDirectory = "seerr-router";
+        RuntimeDirectoryMode = "0700";
+        RuntimeDirectoryPreserve = true;
       }
       // lib.optionalAttrs (firstAdminUser.password != null) {
         LoadCredential = "jellyfin-password:${
@@ -44,7 +46,11 @@ in
         set -euo pipefail
 
         BASE_URL="${baseUrl}/api/v1"
+        ROUTER_COOKIE_FILE="/run/seerr-router/cookies.txt"
         COOKIE_FILE="/run/seerr/cookies.txt"
+        if [ -s "$ROUTER_COOKIE_FILE" ]; then
+          COOKIE_FILE="$ROUTER_COOKIE_FILE"
+        fi
 
         for i in {1..30}; do
           if ${pkgs.curl}/bin/curl -sf "${baseUrl}/api/v1/status" >/dev/null 2>&1; then
@@ -83,7 +89,7 @@ in
             '{username: $username, password: $password}')
 
           LOGIN_HTTP_CODE=$(${pkgs.curl}/bin/curl -s --max-time 30 \
-            -c "/run/seerr-router/cookies.txt" \
+            -c "$ROUTER_COOKIE_FILE" \
             -H "Content-Type: application/json" \
             -d "$LOGIN_PAYLOAD" \
             -o /dev/null \
@@ -95,7 +101,7 @@ in
             exit 1
           fi
 
-          COOKIE_FILE="/run/seerr-router/cookies.txt"
+          COOKIE_FILE="$ROUTER_COOKIE_FILE"
           echo "Login successful, using fresh session"
         fi
 
