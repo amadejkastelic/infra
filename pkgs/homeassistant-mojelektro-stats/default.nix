@@ -7,13 +7,13 @@
 buildHomeAssistantComponent (finalAttrs: {
   owner = "MarZab";
   domain = "mojelektro_stats";
-  version = "2026.12.3";
+  version = "2026.12.4";
 
   src = fetchFromGitHub {
     owner = finalAttrs.owner;
     repo = "mojelektro-stats";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-XStJdWmmCKLeT2H6ugjx44EbDiYteriHLmlUwgoOAaY=";
+    hash = "sha256-JpalziyglzSScwoA8ihFXbKF+gtspzS3VrXIe4OmnMs=";
   };
 
   passthru.updateScript = nix-update-script {
