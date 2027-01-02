@@ -10,6 +10,12 @@ let
   jellyfinCfg = config.services.jellyfin;
   baseUrl = "http://127.0.0.1:${toString cfg.port}";
 
+  jellyfinScheme = if cfg.jellyfin.useSsl then "https" else "http";
+  jellyfinUrlBase = lib.optionalString (
+    cfg.jellyfin.urlBase != ""
+  ) "/${lib.removePrefix "/" cfg.jellyfin.urlBase}";
+  jellyfinUrl = "${jellyfinScheme}://${cfg.jellyfin.hostname}:${toString cfg.jellyfin.port}${jellyfinUrlBase}";
+
   firstAdminName = "admin";
   firstAdminUser = jellyfinCfg.apiConfig.users.${firstAdminName} or { };
 
@@ -76,6 +82,11 @@ in
         }
 
         if [ "$(code "$BASE_URL/settings/sonarr")" != "200" ]; then
+          if ! ${pkgs.curl}/bin/curl -sf --max-time 5 "${jellyfinUrl}/health" >/dev/null; then
+            echo "Jellyfin is not reachable, skipping this run"
+            exit 0
+          fi
+
           echo "Session cookie missing or expired, logging in via Jellyfin..."
           if [ ! -f "$CREDENTIALS_DIRECTORY/jellyfin-password" ]; then
             echo "No Jellyfin admin password available to authenticate the router" >&2
